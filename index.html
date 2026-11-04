@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f2eb">
+  <meta name="description"
+    content="Foam & Fabric House by Sanjay Warkad, Ahilyanagar. Explore sofas, mattresses, curtains, wallpapers, carpets and custom home furnishing solutions.">
+  <title>Foam & Fabric House | Comfort, Crafted for Your Home</title>
+
+  <!-- Foam & Fabric House - Browser Tab Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071b32'/%3E%3Cpath d='M13 31v-5a7 7 0 0 1 14 0v5h10v-5a7 7 0 0 1 14 0v5h2a5 5 0 0 1 5 5v12H6V36a5 5 0 0 1 5-5h2z' fill='%23e52d36'/%3E%3Cpath d='M11 49v5m42-5v5M13 38h38' fill='none' stroke='%23ffffff' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M32 9l2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5-3.6-3.5 5-.7z' fill='%23ffca35'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="announcement">Thoughtful interiors. Made around the way you live. <a href="#contact">Talk to our team
+      <span>→</span></a></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="Foam and Fabric House home">
+      <span class="brand-mark">F<span></span></span>
+      <span class="brand-copy"><strong>FOAM & FABRIC HOUSE</strong><small>COMFORT • CRAFT • HOME</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation"
+      aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#products">Products</a><a href="#our-work">Our Work</a><a href="#process">How We
+        Work</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#contact">Get a quote <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> AHILYANAGAR • COMFORT FOR EVERY HOME</p>
+        <h1>Make room for<br><em>better living.</em></h1>
+        <p class="hero-intro">Beautifully considered sofas, curtains, mattresses and home furnishings — selected and
+          made to bring comfort, character and warmth to your space.</p>
+        <div class="hero-actions"><a class="btn btn-dark" href="#products">Explore our collection <span>→</span></a><a
+            class="text-link" href="#our-work">See what we create <span>↗</span></a></div>
+        <div class="hero-notes">
+          <div><strong>Made for your space</strong><small>Custom options available</small></div>
+          <div><strong>Personal guidance</strong><small>From selection to finish</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
+          alt="Warm contemporary living room with comfortable furniture">
+        <div class="hero-stamp"><span>THE ART OF</span><strong>FEELING<br>AT HOME</strong><i>✳</i></div>
+        <div class="hero-caption"><span>FOAM & FABRIC HOUSE</span><span>Comfort that feels like you.</span></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><span class="trust-icon">✳</span><strong>Personalised choices</strong><small>Styles, sizes and
+          finishes</small></div>
+      <div><span class="trust-icon">⌂</span><strong>Home-focused solutions</strong><small>For every room and
+          corner</small></div>
+      <div><span class="trust-icon">♡</span><strong>Helpful guidance</strong><small>Choose with confidence</small></div>
+      <div><span class="trust-icon">✓</span><strong>Made with care</strong><small>Attention to the details</small></div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">A COLLECTION FOR EVERY CORNER</p>
+          <h2>Find your kind<br>of <em>comfort.</em></h2>
+        </div>
+        <p>Explore our home furnishing categories. Choose a style that speaks to you, then get in touch to discuss
+          sizes, materials and custom requirements.</p>
+      </div>
+      <div class="category-filters" role="group" aria-label="Filter products">
+        <button class="filter-btn active" data-filter="all">All collections</button>
+        <button class="filter-btn" data-filter="sofas">Sofas</button>
+        <button class="filter-btn" data-filter="curtains">Curtains</button>
+        <button class="filter-btn" data-filter="mattresses">Mattresses</button>
+        <button class="filter-btn" data-filter="wallpapers">Wallpapers</button>
+        <button class="filter-btn" data-filter="carpets">Carpets</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="sofas">
+          <div class="product-image"><img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT__mw9PDsJWmKOWCCjRHLm6W0AScD6d28kzqVTf96PbA&s=10"
+              alt="Modern L shaped sofa"><span>SOFAS</span></div>
+          <div class="product-info">
+            <h3>L-shaped sofa</h3>
+            <p>Make the most of your living space with a welcoming corner design. Explore upholstery, size and colour
+              options.</p><button class="product-link enquire" data-product="L-shaped sofa">Enquire about this
+              <b>↗</b></button>
+          </div>
+        </article>
+        <article class="product-card" data-category="sofas">
+          <div class="product-image"><img
+              src="https://images.unsplash.com/photo-1550254478-ead40cc54513?auto=format&fit=crop&w=900&q=80"
+              alt="Contemporary sofa"
+              onerror="this.src='https://images.unsplash.com/photo-1550254478-ead40cc54513?auto=format&fit=crop&w=900&q=80'"><span>SOFAS</span>
+          </div>
+          <div class="product-info">
+            <h3>2 & 3-seater sofas</h3>
+            <p>Versatile seating for everyday family time, relaxed conversations and compact or spacious rooms.</p>
+            <button class="product-link enquire" data-product="2 and 3-seater sofa">Enquire about this <b>↗</b></button>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="sofas">
+          <div class="product-image"><img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOgjuYWUCQShv81icD7HAkKOcCcVEvkiiPV9ne0s_lZg&s=10"
+              alt="Sofa cum bed"><span>SOFAS</span></div>
+          <div class="product-info">
+            <h3>Sofa-cum-bed & custom sofas</h3>
+            <p>Flexible furniture and made-to-order designs planned around your room and preferences.</p><button
+              class="product-link enquire" data-product="Sofa-cum-bed or custom sofa">Enquire about this
+              <b>↗</b></button>
+          </div>
+        </article>
+        <article class="product-card" data-category="curtains">
+          <div class="product-image"><img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4Yf1hgTOv2-JtQEoEeM3fsoNhC3g7mkz1sQY-pUqTPA&s"
+              alt="Cafe / Tier Curtains"><span>CURTAINS</span></div>
+          <div class="product-info">
+            <h3>Cafe / Tier Curtains</h3>
+            <p>Covers only the bottom half of a window. They are short panels commonly used in kitchens and bathrooms to
+              let light in from the top while keeping privacy below.</p><button class="product-link enquire"
+              data-product="Eyelet or pinch-pleat curtains">Enquire about this
+              <b>↗</b></button>
+          </div>
+        </article>
+        <article class="product-card" data-category="curtains">
+          <div class="product-image"><img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBToHpC-ifAZNZztI79I8eGv-nsxCvHRzHrCQKRjqc7m9fkNsRA5AmQ8K-&s=10"
+              alt="Pinch Pleat Curtains"><span>CURTAINS</span></div>
+          <div class="product-info">
+            <h3>Pinch Pleat Curtains</h3>
+            <p>Uses fabric that is tightly stitched and pinched into groups of two or three folds at the top. They look
+              formal and must be hung using metal drapery hooks on a track or rings.</p><button
+              class="product-link enquire" data-product="Sheer or layered curtains">Enquire about this <b>↗</b></button>
+          </div>
+        </article>
+        <article class="product-card" data-category="curtains">
+          <div class="product-image"><img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoIPPUWPb6XTptyvntDYSfeIVKTShp05ZtSIRiDxK9wQ&s"
+              alt="Long-Door Curtains (9 Feet / 10 Feet)"><span>CURTAINS</span></div>
+          <div class="product-info">
+            <h3>Long-Door Curtains (9 Feet / 10 Feet)</h3>
+            <p>Explore privacy and light-control choices, including Roman and custom-size options.</p><button
+              class="product-link enquire" data-product="Blackout or Roman curtains">Enquire about this
+              <b>↗</b></button>
+          </div>
+        </article>
+        <article class="product-card" data-category="mattresses">
+          <div class="product-image"><img
+              src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=900&q=80"
+              alt="Comfortable mattress and bed"><span>MATTRESSES</span></div>
+          <div class="product-info">
+            <h3>Foam & comfort mattresses</h3>
+            <p>Discuss firmness, thickness, dimensions and suitable options for your sleeping needs.</p><button
+              class="product-link enquire" data-product="Foam or comfort mattress">Enquire about this <b>↗</b></button>
+          </div>
+        </article>
+        <article class="product-card" data-category="mattresses">
+          <div class="product-image"><img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHW0xha3CSe51_QGm2s3rT5fN5pfHVNyEVV-AI84bCkA&s"
+              alt="Bedroom with premium mattress"><span>MATTRESSES</span></div>
+          <div class="product-info">
+            <h3>Orthopedic, memory foam & more</h3>
+            <p>Explore mattress types and ask the team about available materials and specifications.</p><button
+              class="product-link enquire" data-product="Orthopedic or memory foam mattress">Enquire about this
+              <b>↗</b></button>
+          </div>
+        </article>
+        <article class="product-card" data-category="wallpapers">
+          <div class="product-image"><img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzhTDJtMjcC0vAIUhGVbO5tiADMQpbSmceaddom6Nk0Q&s=10"
+              alt="Decorative feature wall"><span>WALLPAPERS</span></div>
+          <div class="product-info">
+            <h3>Textured & 3D wallpapers</h3>
+            <p>Add depth and character with decorative wall finishes and statement patterns.</p><button
+              class="product-link enquire" data-product="Textured or 3D wallpaper">Enquire about this <b>↗</b></button>
+          </div>
+        </article>
+        <article class="product-card" data-category="wallpapers">
+          <div class="product-image"><img
+              src="https://cdn.magicdecor.in/com/2024/10/31181501/Heritage-Bloom-Wallpaper-Mural-M-710x488.jpg"
+              alt="Patterned wallpaper interior"><span>WALLPAPERS</span></div>
+          <div class="product-info">
+            <h3>Floral, geometric & printed</h3>
+            <p>Find a pattern and finish that works with your furniture, colours and room mood.</p><button
+              class="product-link enquire" data-product="Floral, geometric or printed wallpaper">Enquire about this
+              <b>↗</b></button>
+          </div>
+        </article>
+        <article class="product-card" data-category="carpets">
+          <div class="product-image"><img
+              src="https://images.unsplash.com/photo-1600166898405-da9535204843?auto=format&fit=crop&w=900&q=80"
+              alt="Modern area rug"><span>CARPETS</span></div>
+          <div class="product-info">
+            <h3>Area rugs & designer carpets</h3>
+            <p>Bring a room together with colour, pattern and texture underfoot.</p><button class="product-link enquire"
+              data-product="Area rug or designer carpet">Enquire about this <b>↗</b></button>
+          </div>
+        </article>
+        <article class="product-card" data-category="carpets">
+          <div class="product-image"><img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9dgNZgKuurh7yovEF8YMIItg1pxv8kcFDOF4alAx8Uw&s=10"
+              alt="Soft carpet in living room"><span>CARPETS</span></div>
+          <div class="product-info">
+            <h3>Shaggy, Persian & wall-to-wall</h3>
+            <p>Explore traditional and contemporary carpet styles, subject to availability.</p><button
+              class="product-link enquire" data-product="Shaggy, Persian or wall-to-wall carpet">Enquire about this
+              <b>↗</b></button>
+          </div>
+        </article>
+      </div>
+      <p class="catalogue-note">The catalogue shows examples of product styles. Exact models, materials, colours, sizes
+        and availability should be confirmed with the shop.</p>
+    </section>
+
+    <section class="custom-banner section">
+      <div class="custom-image"><img
+          src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=85"
+          alt="Tailored curtains in a bright home"></div>
+      <div class="custom-copy">
+        <p class="eyebrow">MADE AROUND YOUR MEASUREMENTS</p>
+        <h2>Your room.<br><em>Your measurements.</em><br>Your choice.</h2>
+        <p>Planning custom curtains, a sofa or a mattress? Share your dimensions, preferred look and requirements. We’ll
+          discuss suitable options and provide a quotation and estimated timeline before you confirm.</p><a
+          class="btn btn-light" href="#contact" data-enquiry="Custom product consultation">Discuss a custom order
+          <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="section" id="our-work">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">IDEAS BROUGHT INTO REAL SPACES</p>
+          <h2>Made to feel<br><em>at home.</em></h2>
+        </div>
+        <p>Explore inspiration for sofas, curtains, mattresses and coordinated interiors. Replace these illustrative
+          photographs with the shop’s own completed projects for an authentic portfolio.</p>
+      </div>
+      <div class="work-grid">
+        <figure class="work-large"><img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdgEwd-kwUrA6OQnErP9MAo176vR48mAnZky7lHqs6KA&s=10"
+            alt="Warm living room interior">
+          <figcaption><span>01 / LIVING SPACES</span><strong>Comfort at the heart of home</strong></figcaption>
+        </figure>
+        <figure><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85"
+            alt="Curtains and living room">
+          <figcaption><span>02 / WINDOW STYLING</span><strong>Finishing touches that soften a room</strong></figcaption>
+        </figure>
+        <figure><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=900&q=85"
+            alt="Calm bedroom">
+          <figcaption><span>03 / BEDROOM COMFORT</span><strong>A restful place to recharge</strong></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section process-section" id="process">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">A CLEAR, PERSONAL PROCESS</p>
+          <h2>From first idea<br>to <em>finished detail.</em></h2>
+        </div>
+        <p>We make it easy to start a conversation, understand the options and plan your order. The exact production and
+          delivery schedule is confirmed after reviewing your requirements.</p>
+      </div>
+      <div class="steps">
+        <article><span>01</span>
+          <div class="step-icon">⌕</div>
+          <h3>Tell us what you need</h3>
+          <p>Choose a product and share your room details, measurements, photos or inspiration.</p>
+        </article>
+        <article><span>02</span>
+          <div class="step-icon">◇</div>
+          <h3>Explore your options</h3>
+          <p>Discuss styles, materials, colours, dimensions and suitable choices with the team.</p>
+        </article>
+        <article><span>03</span>
+          <div class="step-icon">₹</div>
+          <h3>Review your quotation</h3>
+          <p>Understand the price, scope, estimated completion time and any applicable offer.</p>
+        </article>
+        <article><span>04</span>
+          <div class="step-icon">✓</div>
+          <h3>Confirm and complete</h3>
+          <p>Once approved, the order is planned, prepared and coordinated for delivery or fitting.</p>
+        </article>
+      </div>
+      <div class="timeline-note"><strong>How many days will a custom curtain take?</strong>
+        <p>Timing depends on measurements, fabric availability, design, quantity and installation needs. Send your
+          requirements and we’ll confirm an estimated timeline before you place the order.</p>
+      </div>
+    </section>
+
+    <section class="benefits-section">
+      <div class="section benefit-inner">
+        <div>
+          <p class="eyebrow">A BETTER WAY TO CHOOSE</p>
+          <h2>Good choices.<br><em>Lasting value.</em></h2>
+          <p class="benefit-intro">The right furnishing should suit your home, your everyday needs and the budget you
+            have in mind. Our team can help you compare options before deciding.</p><a class="text-link"
+            href="#contact">Ask us what suits your home <span>↗</span></a>
+        </div>
+        <div class="benefit-list">
+          <article><b>01</b>
+            <div>
+              <h3>Choose what fits</h3>
+              <p>Discuss room dimensions, use and design before settling on a product.</p>
+            </div>
+          </article>
+          <article><b>02</b>
+            <div>
+              <h3>Compare materials and finishes</h3>
+              <p>Understand available fabric, foam, patterns and other product choices.</p>
+            </div>
+          </article>
+          <article><b>03</b>
+            <div>
+              <h3>Plan your budget</h3>
+              <p>Ask for a clear quotation and explore options at different price points.</p>
+            </div>
+          </article>
+          <article><b>04</b>
+            <div>
+              <h3>Ask about current offers</h3>
+              <p>Enquire about any active seasonal, combination or bulk-order offers.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section why-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">WHY FOAM & FABRIC HOUSE</p>
+          <h2>Personal service.<br><em>Thoughtful choices.</em></h2>
+        </div>
+        <p>We want customers to feel informed and comfortable throughout the buying process. Speak with us about your
+          needs and we’ll help you understand the available choices.</p>
+      </div>
+      <div class="why-grid">
+        <article><span>✳</span>
+          <h3>Choice for your home</h3>
+          <p>Explore furnishing options across sofas, curtains, mattresses, wallpapers and carpets.</p>
+        </article>
+        <article><span>⌂</span>
+          <h3>Custom discussions</h3>
+          <p>Talk through dimensions, designs and requirements for a more suitable fit.</p>
+        </article>
+        <article><span>♡</span>
+          <h3>Helpful guidance</h3>
+          <p>Get assistance comparing styles, materials and practical considerations.</p>
+        </article>
+        <article><span>₹</span>
+          <h3>Value-conscious options</h3>
+          <p>Discuss options that work with your needs and budget before confirming.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-photo"><img
+          src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85"
+          alt="Warm and welcoming home interior">
+        <div class="photo-label">MADE FOR EVERYDAY LIVING</div>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">A LOCAL BUSINESS WITH A PERSONAL TOUCH</p>
+        <h2>Meet the person<br>behind <em>the house.</em></h2>
+        <p>Foam & Fabric House is owned by <strong>Sanjay Warkad</strong> and is based in Savedi, Ahilyanagar. The
+          business offers a range of home furnishing products including sofas, mattresses, curtains, wallpapers and
+          carpets.</p>
+        <p>Whether you are refreshing one room or planning a more complete interior update, get in touch to discuss your
+          ideas and product requirements.</p>
+        <div class="owner-sign"><span>YOUR BUSINESS CONTACT</span><strong>Sanjay Warkad</strong><small>Owner • Foam &
+            Fabric House</small></div><a class="btn btn-dark" href="#contact">Get in touch <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="section second-business" id="wood-force">
+      <div class="second-business-copy">
+        <p class="eyebrow">ALSO FROM THE OWNER</p>
+        <h2>WOOD <em>FORCE</em></h2>
+        <p class="second-subtitle">POLY ADHESIVE INDUSTRY</p>
+        <p>A second business by Sanjay Warkad, focused on manufacturing different types of adhesives. Find the business
+          at MIDC, Nagapur, Ahilyanagar.</p><a class="text-link"
+          href="https://www.google.com/maps/search/?api=1&query=WOOD+FORCE+Poly+Adhesive+Industry+MIDC+Nagapur+Ahilyanagar+414111"
+          target="_blank" rel="noopener">View business location <span>↗</span></a>
+      </div>
+      <div class="second-business-images"><img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo-z24SHbDIlj3fuPsFNmBekBsGlxTVUlf7bCrx8MjmQ&s=10"
+          alt="Industrial manufacturing workspace"><img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ73JBrDYmqeQAN_G4TH9Ye5d-i3IRUX7buVkPrFPSaw&s=10"
+          alt="Industrial product manufacturing"><span class="image-overlay-label">A SECOND BUSINESS<br>BY SANJAY
+          WARKAD</span></div>
+      <div class="second-address"><strong>WOOD FORCE • Poly Adhesive Industry</strong><span>MIDC, Nagapur, Ahilyanagar –
+          414111</span></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-intro">
+        <p class="eyebrow">LET’S TALK ABOUT YOUR SPACE</p>
+        <h2>Have a project<br>in <em>mind?</em></h2>
+        <p>Tell us what you’re looking for. Call, WhatsApp or send an enquiry and the team can help you take the next
+          step.</p>
+        <div class="contact-methods"><a href="tel:+918975449484"><span>CALL</span><strong>89754
+              49484</strong><small>Primary contact</small></a><a href="tel:+918669035001"><span>CALL</span><strong>86690
+              35001</strong><small>Alternate contact</small></a><a
+            href="https://wa.me/918975449484?text=Hello%20Foam%20%26%20Fabric%20House%2C%20I%20would%20like%20to%20enquire."
+            target="_blank" rel="noopener"><span>WHATSAPP</span><strong>Message ↗</strong><small>Quick product
+              enquiry</small></a></div>
+      </div>
+      <form class="enquiry-form" id="enquiryForm">
+        <p class="eyebrow">SEND AN ENQUIRY</p>
+        <h3>How can we help?</h3>
+        <label>Your name<input type="text" name="name" placeholder="Enter your name" required></label>
+        <label>Phone number<input type="tel" name="phone" placeholder="Your mobile number" required
+            pattern="[0-9+\-\s]{8,16}"></label>
+        <label>What are you interested in?<select name="product" id="productSelect">
+            <option value="">Choose a product</option>
+            <option>Sofa</option>
+            <option>Mattress</option>
+            <option>Curtains</option>
+            <option>Wallpaper</option>
+            <option>Carpet</option>
+            <option>Custom product consultation</option>
+            <option>Other</option>
+          </select></label>
+        <label>Tell us a little more<textarea name="message" id="messageField" rows="4"
+            placeholder="Share measurements, style, quantity or questions..."></textarea></label>
+        <button class="btn btn-dark submit-btn" type="submit">Prepare enquiry <span>→</span></button>
+        <small class="form-note">This opens your email app with the enquiry prepared. No information is stored on this
+          website.</small>
+      </form>
+    </section>
+
+    <section class="location-section">
+      <div class="location-copy">
+        <p class="eyebrow">COME SAY HELLO</p>
+        <h2>Visit our<br><em>Shop.</em></h2>
+        <p><strong>Foam & Fabric House</strong><br>Near Cottage Corner, Tapovan Road,<br>Savedi, Ahilyanagar – 414003.
+        </p><a class="btn btn-light" href="https://maps.app.goo.gl/ftnGxuLBMQYFWHBQ9" target="_blank"
+          rel="noopener">Open directions <span>↗</span></a><small>Map search opens Google Maps. Please
+          confirm the exact map pin and business hours with the shop.</small>
+      </div>
+      <div class="map-frame"><iframe title="Map search for Foam and Fabric House, Savedi, Ahilyanagar"
+          src="https://www.google.com/maps?q=Foam+%26+Fabric+House+Near+Cottage+Corner+Tapovan+Road+Savedi+Ahilyanagar+414003&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand"><a class="brand brand-light" href="#home"><span
+            class="brand-mark">F<span></span></span><span class="brand-copy"><strong>FOAM & FABRIC
+              HOUSE</strong><small>COMFORT • CRAFT • HOME</small></span></a>
+        <p>Thoughtful furnishings and personal guidance for a home that feels like yours.</p>
+      </div>
+      <div>
+        <h4>Explore</h4><a href="#products">Products</a><a href="#our-work">Our Work</a><a href="#process">How We
+          Work</a><a href="#about">About Us</a>
+      </div>
+      <div>
+        <h4>Get in touch</h4><a href="tel:+918975449484">89754 49484</a><a href="tel:+918669035001">86690 35001</a><a
+          href="https://wa.me/918975449484" target="_blank" rel="noopener">WhatsApp ↗</a><a href="#contact">Send an
+          enquiry</a>
+      </div>
+      <div>
+        <h4>Find us</h4>
+        <p>Near Cottage Corner,<br>Tapovan Road, Savedi,<br>Ahilyanagar – 414003.</p><a href="#wood-force">Our other
+          business: WOOD FORCE ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Foam & Fabric House. All rights reserved.</span><span
+        class="made-by">Made and designed by <a href="https://sanchitbuilds.vercel.app/" target="_blank"
+          rel="noopener">SanchitBuilds.com ↗</a></span><a href="#top" class="back-top">Back to top ↑</a></div>
+  </footer>
+
+  <a class="floating-whatsapp"
+    href="https://wa.me/918975449484?text=Hello%20Foam%20%26%20Fabric%20House%2C%20I%20would%20like%20to%20enquire."
+    target="_blank" rel="noopener" aria-label="Chat with Foam and Fabric House on WhatsApp">◉<span>WhatsApp</span></a>
+  <script src="script.js"></script>
+</body>
+
+</html>
